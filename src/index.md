@@ -10,6 +10,7 @@ Some of my work is listed under my deadname; contact me privately if you need it
 
 ## Articles
 
+- [The "get gud" Mindset](./get-gud.md)
 - [How (Not) to Write Documentation](./documentation.html)
 - [Self-Documenting Code](./self-documenting-code.html)
 - [Compiler Tools](./compiler-tools.html)

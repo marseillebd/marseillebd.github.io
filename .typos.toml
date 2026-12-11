@@ -1,0 +1,3 @@
+[type.GETGUD]
+extend-glob = ["get-gud.md", "index.md"]
+extend-ignore-words-re = [ "gud" ]
