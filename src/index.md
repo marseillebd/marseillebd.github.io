@@ -10,6 +10,7 @@ Some of my work is listed under my deadname; contact me privately if you need it
 
 ## Articles
 
+- [Is the Simplicity of C Real?](./the-simplicity-of-c.html)
 - [The "get gud" Mindset](./get-gud.md)
 - [How (Not) to Write Documentation](./documentation.html)
 - [Self-Documenting Code](./self-documenting-code.html)
